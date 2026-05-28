@@ -1,0 +1,115 @@
+{
+    "boot": {
+        "core-file": "kernel.core.umps",
+        "load-core-file": true
+    },
+    "bootstrap-rom": "/usr/share/umps3/coreboot.rom.umps",
+    "clock-rate": 1,
+    "devices": {
+        "disk0": {
+            "enabled": false,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/fibEight.umps"
+        },
+        "disk1": {
+            "enabled": false,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/fibEleven.umps"
+        },
+        "disk2": {
+            "enabled": false,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/fibNine.umps"
+        },
+        "disk3": {
+            "enabled": false,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/fibSeven.umps"
+        },
+        "disk4": {
+            "enabled": false,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/fibTen.umps"
+        },
+        "disk5": {
+            "enabled": false,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/terminalReader.umps"
+        },
+        "disk6": {
+            "enabled": false,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/terminalTest2.c"
+        },
+        "disk7": {
+            "enabled": false,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/terminalTest3.umps"
+        },
+        "flash0": {
+            "enabled": true,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/reverseString.umps"
+        },
+        "flash1": {
+            "enabled": true,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/terminalTest7.umps"
+        },
+        "flash2": {
+            "enabled": true,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/fibEight.umps"
+        },
+        "flash3": {
+            "enabled": true,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/fibTen.umps"
+        },
+        "flash4": {
+            "enabled": true,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/strConcat1.umps"
+        },
+        "flash5": {
+            "enabled": true,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/quickSort.umps"
+        },
+        "flash6": {
+            "enabled": true,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/swapStress7.umps"
+        },
+        "flash7": {
+            "enabled": true,
+            "file": "/home/aniketgauba67/Documents/CS372-S25/pandos/phase3/testers/testers/timeOfDay.umps"
+        },
+        "terminal0": {
+            "enabled": true,
+            "file": "term0.umps"
+        },
+        "terminal1": {
+            "enabled": true,
+            "file": "term1.umps"
+        },
+        "terminal2": {
+            "enabled": true,
+            "file": "term2.umps"
+        },
+        "terminal3": {
+            "enabled": true,
+            "file": "term3.umps"
+        },
+        "terminal4": {
+            "enabled": true,
+            "file": "term4.umps"
+        },
+        "terminal5": {
+            "enabled": true,
+            "file": "term5.umps"
+        },
+        "terminal6": {
+            "enabled": true,
+            "file": "term6.umps"
+        },
+        "terminal7": {
+            "enabled": true,
+            "file": "term7.umps"
+        }
+    },
+    "execution-rom": "/usr/share/umps3/exec.rom.umps",
+    "num-processors": 1,
+    "num-ram-frames": 128,
+    "symbol-table": {
+        "asid": 64,
+        "file": "kernel.stab.umps"
+    },
+    "tlb-floor-address": "0x80000000",
+    "tlb-size": 16
+}
